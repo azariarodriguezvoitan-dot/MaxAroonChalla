@@ -375,7 +375,7 @@ export default {
       'Leadership, training and a vision for a generation of young Africans able to create their opportunities.',
     navTitle: 'Navigation',
     contactTitle: 'Contact',
-    note: 'Official contact details coming soon.',
+    note: 'Reach out directly:',
     rights: 'All rights reserved.',
   },
   notFound: {

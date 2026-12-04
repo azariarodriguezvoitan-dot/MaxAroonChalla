@@ -16,6 +16,10 @@
 export const whatsappNumber = '+229 97 66 38 99'
 export const socials = [
   {
+    label: 'LinkedIn',
+    href: 'https://bj.linkedin.com/in/ay%C3%A9desso-aaron-challa-05827322a',
+  },
+  {
     label: 'Facebook',
     href: 'https://www.facebook.com/people/Max-Aaron-Challa/61594454671585/',
   },

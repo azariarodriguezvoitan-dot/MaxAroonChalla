@@ -359,7 +359,7 @@ export default {
       'Leadership, formation et vision pour une jeunesse africaine capable de créer ses opportunités.',
     navTitle: 'Navigation',
     contactTitle: 'Contact',
-    note: 'Coordonnées officielles à venir.',
+    note: 'Échangez directement avec moi :',
     rights: 'Tous droits réservés.',
   },
   notFound: {
