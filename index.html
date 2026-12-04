@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Ayédesso Max Aaron CHALLA — Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio officiel d'Ayédesso Max Aaron CHALLA, fondateur d'Africa Winners Union et Directeur Général du Cabinet Good ASo Consulting."
+    />
+    <meta name="author" content="Ayédesso Max Aaron CHALLA" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link
+      rel="preload"
+      as="image"
+      href="/images/hero-portrait.webp"
+      imagesrcset="/images/hero-portrait-sm.webp 800w, /images/hero-portrait.webp 1400w"
+      imagesizes="100vw"
+      fetchpriority="high"
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/plus-jakarta-sans-variable.woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      href="/fonts/rethink-sans-variable.woff2"
+      crossorigin
+    />
+    <meta name="theme-color" content="#101D38" />
+    <meta name="robots" content="index, follow" />
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('amac-theme')
+          if (theme !== 'dark' && theme !== 'light') {
+            theme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'
+          }
+          document.documentElement.dataset.theme = theme
+          document.documentElement.style.colorScheme = theme
+          var lang = localStorage.getItem('amac-lang')
+          if (lang === 'fr' || lang === 'en') document.documentElement.lang = lang
+        } catch (e) {
+          document.documentElement.dataset.theme = 'dark'
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
